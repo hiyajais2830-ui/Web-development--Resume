@@ -96,3 +96,34 @@ footer {
     color: #777;
     font-size: 0.9rem;
 }
+/* Updated colour palette and spacing */
+body {
+    background-color: #f7f5ef;
+    color: #18324c;
+}
+
+.navbar {
+    background-color: #18324c;
+}
+
+.container {
+    max-width: 960px;
+}
+
+.card {
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.header-section h1 {
+    color: #18324c;
+}
+
+h2 {
+    color: #18324c;
+    border-bottom-color: #327c80;
+}
+
+.skill-item {
+    background-color: #327c80;
+}
